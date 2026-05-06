@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hochzeitseinladung | 02.08.2026</title>
+
+  <style>
+    :root {
+      --bg: #f8f3ed;
+      --card: rgba(255, 255, 255, 0.82);
+      --text: #2d2723;
+      --muted: #7b6f66;
+      --gold: #b99a5b;
+      --gold-dark: #8d713e;
+      --shadow: 0 20px 60px rgba(45, 39, 35, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Georgia", "Times New Roman", serif;
+      background:
+        linear-gradient(rgba(248, 243, 237, 0.84), rgba(248, 243, 237, 0.92)),
+        url("https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=1800&q=80");
+      background-size: cover;
+      background-position: center;
+      color: var(--text);
+      min-height: 100vh;
+    }
+
+    .page {
+      width: min(1050px, 92%);
+      margin: 0 auto;
+      padding: 48px 0;
+    }
+
+    .hero {
+      min-height: 88vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .invite-card {
+      width: min(760px, 100%);
+      background: var(--card);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(185, 154, 91, 0.35);
+      border-radius: 34px;
+      padding: 58px 42px;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .invite-card::before,
+    .invite-card::after {
+      content: "";
+      position: absolute;
+      width: 170px;
+      height: 170px;
+      border: 1px solid rgba(185, 154, 91, 0.28);
+      border-radius: 50%;
+    }
+
+    .invite-card::before {
+      top: -70px;
+      left: -70px;
+</html>
